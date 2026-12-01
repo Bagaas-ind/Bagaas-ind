@@ -68,8 +68,17 @@
 
 ## 📊 GitHub Statistics
 
-The profile rank card is being configured with a dedicated GitHub token. It will be displayed here after the first successful workflow run.
-
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Bagaas-ind&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    alt="Bagaas GitHub Stats and Rank"
+  />
+  <br/>
+  <img
+    src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
+    alt="Bagaas GitHub Contribution Streak"
+  />
+</div>
 ## 🤝 Connect
 
 <div align="center">
