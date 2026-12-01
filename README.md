@@ -26,7 +26,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Technologies and tools" />
 </div>
 
-## 💼 Professional Experience
+## 💼 Work experience | Internship
 
 <details open>
 <summary><strong>🇬🇧 English</strong></summary>
