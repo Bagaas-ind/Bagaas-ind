@@ -71,12 +71,12 @@
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/stats.svg"
+    src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/stats.svg?v=76fe32e"
     alt="Bagaas GitHub Stats and Rank"
   />
   <br/>
   <img
-    src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/top-langs.svg"
+    src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/top-langs.svg?v=76fe32e"
     alt="Most used programming languages across public GitHub repositories"
   />
   <br/>
