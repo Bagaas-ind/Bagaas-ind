@@ -26,27 +26,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Technologies and tools" />
 </div>
 
-## 🚀 Featured Projects
-
-### [SaaS Starter Midtrans](https://github.com/Bagaas-ind/Saas-starter-midtrans)
-A Next.js SaaS starter kit with Supabase authentication, subscription-oriented plans, and Midtrans Snap payment integration.
-
-- **Stack:** Next.js 15, React, TypeScript, Supabase, PostgreSQL, Midtrans
-- **Demo:** [saas-starter-midtrans.vercel.app](https://saas-starter-midtrans.vercel.app/)
-- **Status:** Sandbox MVP tested; production payment flow is not yet verified.
-
-### [StackPilot](https://github.com/Bagaas-ind/StackPilot)
-A cross-stack CLI toolkit for setting up development environments and generating application projects.
-
-- **Stack:** Node.js, JavaScript
-- **Highlights:** Runtime Doctor, framework installer, application generator, and environment/database management tools.
-
-### [Desktop File Sorter](https://github.com/Bagaas-ind/desktop-file-sorter)
-A Python desktop utility that scans and organizes files into practical categories through a graphical interface.
-
-- **Stack:** Python
-- **Highlights:** File scanning, category-based organization, and undo support.
-
 ## 💼 Experience
 
 **Network Technician — PT ACS Wineto** · 5 Months
@@ -65,16 +44,7 @@ A Python desktop utility that scans and organizes files into practical categorie
 <div align="center">
 
 <a href="https://github.com/Bagaas-ind">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bagaas-ind&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=86400" alt="Bagaas's GitHub statistics" />
-</a>
-<a href="https://github.com/Bagaas-ind">
-  <img height="165" src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&cache=86400" alt="Bagaas's GitHub contribution streak" />
-</a>
-
-<br/>
-
-<a href="https://github.com/Bagaas-ind">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagaas-ind&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&cache_seconds=86400" alt="Most used programming languages" />
+  <img width="60%" src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&cache=86400" alt="Bagaas's GitHub contribution streak" />
 </a>
 
 </div>
