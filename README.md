@@ -70,7 +70,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Bagaas-ind&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    src="https://github-stats-extended.vercel.app/api?username=Bagaas-ind&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&cache_seconds=86400"
     alt="Bagaas GitHub Stats and Rank"
   />
   <br/>
@@ -79,20 +79,18 @@
     alt="Bagaas GitHub Contribution Streak"
   />
 </div>
+---
+
 ## 🤝 Connect
 
 <div align="center">
-
-<a href="mailto:bagasdwiakbaar@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/_____bagaas.a/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-
-<br/><br/>
-
-**Build · Learn · Improve · Repeat**
-
+  <a href="mailto:bagasdwiakbaar@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/_____bagaas.a/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <br/><br/>
+  <strong>Build · Learn · Improve · Repeat</strong>
 </div>
