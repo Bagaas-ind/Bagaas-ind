@@ -70,10 +70,12 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/stats.svg?v=7713ce8"
-    alt="Bagaas GitHub Stats and Rank"
-  />
+  <a href="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/stats.svg" target="_blank">
+    <img
+      src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/stats.svg?v=20261201"
+      alt="Bagaas's GitHub Stats — 6 stars, 497 commits, 62 PRs, 2 issues, Rank B-"
+    />
+  </a>
   <br/>
   <img
     src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/top-langs.svg?v=76fe32e"
