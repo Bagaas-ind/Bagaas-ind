@@ -71,12 +71,12 @@
 
 <div align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=Bagaas-ind&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    src="./profile/stats.svg"
     alt="Bagaas GitHub Stats and Rank"
   />
   <br/>
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagaas-ind&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&card_width=600"
+    src="./profile/top-langs.svg"
     alt="Most used programming languages across public GitHub repositories"
   />
   <br/>
