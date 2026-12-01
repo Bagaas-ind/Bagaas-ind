@@ -71,7 +71,7 @@
 
 <div align="center">
   <img
-    src="./profile/stats.svg"
+    src="https://raw.githubusercontent.com/Bagaas-ind/Bagaas-ind/main/profile/stats.svg?v=7713ce8"
     alt="Bagaas GitHub Stats and Rank"
   />
   <br/>
