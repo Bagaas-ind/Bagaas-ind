@@ -20,6 +20,21 @@
 - 🧩 Focused on turning real-world problems into useful, maintainable software.
 - 🌱 Currently improving my skills in backend development, system design, and deployment.
 
+## 🎓 Education
+
+**Universitas Insan Pembangunan Indonesia**  
+Bachelor-level Program — Information Systems  
+2024 – Present · Semester 5
+
+### 📚 Academic Performance
+
+| Academic Record | GPA |
+|:--|--:|
+| Semester 2 | **2.87 / 4.00** |
+| Semester 3 | **3.13 / 4.00** |
+
+*GPA values are shown as reported. Individual course letter grades are not listed because a verified course-by-course grade record has not been provided.*
+
 ## 🛠️ Tech Stack
 
 <div align="center">
