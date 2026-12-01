@@ -13,56 +13,12 @@
 
 ---
 
-<details open>
-<summary><strong>🇮🇩 Bahasa Indonesia</strong></summary>
-
-## 👋 Tentang Saya
-
-- 🎓 Mahasiswa Sistem Informasi di **Universitas Insan Pembangunan Indonesia**.
-- 💻 Berfokus pada pengembangan aplikasi web fullstack, tools developer, dan otomasi.
-- 🧩 Senang mengubah permasalahan nyata menjadi perangkat lunak yang berguna dan mudah dipelihara.
-- 🌱 Saat ini terus mengembangkan kemampuan backend, perancangan sistem, dan deployment.
-
-## 🛠️ Teknologi & Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Teknologi dan tools yang digunakan" />
-</div>
-
-## 💼 Pengalaman
-
-**Network Technician — PT ACS Wineto** · 5 Bulan
-
-- Melakukan instalasi koneksi Wi-Fi di lokasi pelanggan.
-- Memeriksa kualitas modem dan menangani troubleshooting jaringan dasar.
-- Berkoordinasi dengan tim teknis selama proses instalasi.
-
-**Electrical Panel Assembly — PT Simetri** · 1 Bulan
-
-- Membantu perakitan panel listrik dan persiapan komponen.
-- Mendukung pekerjaan proyek panel listrik untuk kebutuhan rumah sakit.
-
-## 📊 Statistik GitHub
-
-Kartu statistik dibuat otomatis melalui GitHub Actions dan disimpan langsung di repository ini agar tidak bergantung pada layanan gambar publik yang sering terkena rate limit.
-
-<div align="center">
-  <img src="./profile/stats.svg" alt="Statistik GitHub dan peringkat profil Bagaas" />
-  <br/>
-  <img src="./profile/top-langs.svg" alt="Bahasa pemrograman yang paling sering digunakan" />
-</div>
-
-</details>
-
-<details>
-<summary><strong>🇬🇧 English</strong></summary>
-
 ## 👋 About Me
 
-- 🎓 Information Systems student at **Universitas Insan Pembangunan Indonesia**.
-- 💻 Focused on fullstack web applications, developer tools, and practical automation.
-- 🧩 I enjoy turning real-world problems into useful and maintainable software.
-- 🌱 Currently improving my skills in backend development, system design, and deployment.
+- Information Systems student at **Universitas Insan Pembangunan Indonesia**.
+- Fullstack web developer focused on building practical web applications, developer tools, and automation utilities.
+- Interested in backend engineering, database design, API development, and deployment.
+- I value maintainable code, clear documentation, and solving real operational problems through software.
 
 ## 🛠️ Tech Stack
 
@@ -70,28 +26,45 @@ Kartu statistik dibuat otomatis melalui GitHub Actions dan disimpan langsung di 
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Technologies and tools" />
 </div>
 
-## 💼 Experience
+## 💼 Professional Experience
 
-**Network Technician — PT ACS Wineto** · 5 Months
+### Network Technician — PT ACS Wineto
+*5 months*
 
-- Installed Wi-Fi connections at customer locations.
-- Performed modem quality checks and basic network troubleshooting.
-- Coordinated with technical teams during installation operations.
+- Installed and configured customer Wi-Fi connections, including modem setup and basic network connectivity checks.
+- Performed initial troubleshooting for connection and modem-related issues to support service readiness.
+- Coordinated with the technical team during field installations and service tasks.
 
-**Electrical Panel Assembly — PT Simetri** · 1 Month
+### Production Operator — PT Inti Nomika Indonesia
+*1 year*
 
-- Assisted with electrical panel assembly and component preparation.
-- Supported electrical panel projects for hospital requirements.
+- Supported carton production activities, including packing, product handling, and preparation for dispatch.
+- Followed production instructions and quality checks to help maintain consistent output.
+- Prepared routine production records and reported work progress to the team.
+
+### Warehouse Picker — Sociolla Warehouse
+*2 months · Seasonal*
+
+- Picked cosmetic products based on order information and warehouse picking procedures.
+- Checked product items and quantities before moving orders to the next fulfillment stage.
+- Helped maintain an organized picking area and supported daily warehouse operations.
+
+### Electrical Panel Assembly — PT Simetri
+*1 month*
+
+- Assisted with electrical panel assembly by preparing components and supporting basic installation tasks.
+- Followed team instructions and project requirements for panel work intended for hospital facilities.
+- Supported the assembly team in keeping components and work areas organized.
 
 ## 📊 GitHub Statistics
 
-Stats cards are generated automatically with GitHub Actions and stored in this repository to avoid relying on public image services that may be rate-limited.
+The profile rank card is generated and stored in this repository through GitHub Actions.
 
-</details>
+<div align="center">
+  <img src="./profile/stats.svg" alt="GitHub statistics and profile rank" />
+</div>
 
----
-
-## 🤝 Terhubung / Connect
+## 🤝 Connect
 
 <div align="center">
 
