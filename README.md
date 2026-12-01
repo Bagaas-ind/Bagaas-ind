@@ -23,7 +23,7 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,laravel,tailwind,bootstrap,mysql,postgres,supabase,nodejs,git,github,vscode&perline=9" alt="Technologies and tools I have used in my projects" />
 </div>
 
 
