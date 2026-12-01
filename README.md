@@ -20,21 +20,6 @@
 - 🧩 Focused on turning real-world problems into useful, maintainable software.
 - 🌱 Currently improving my skills in backend development, system design, and deployment.
 
-## 🎓 Education
-
-**Universitas Insan Pembangunan Indonesia**  
-Bachelor-level Program — Information Systems  
-2024 – Present · Semester 5
-
-### 📚 Academic Performance
-
-| Academic Record | GPA |
-|:--|--:|
-| Semester 2 | **2.87 / 4.00** |
-| Semester 3 | **3.13 / 4.00** |
-
-*GPA values are shown as reported. Individual course letter grades are not listed because a verified course-by-course grade record has not been provided.*
-
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -59,7 +44,10 @@ Bachelor-level Program — Information Systems
 <div align="center">
 
 <a href="https://github.com/Bagaas-ind">
-  <img width="60%" src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&cache=86400" alt="Bagaas's GitHub contribution streak" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Bagaas-ind&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=86400" alt="Bagaas's GitHub stats and profile rank" />
+</a>
+<a href="https://github.com/Bagaas-ind">
+  <img height="180" src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&cache=86400" alt="Bagaas's GitHub contribution streak" />
 </a>
 
 </div>
