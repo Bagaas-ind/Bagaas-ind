@@ -28,33 +28,43 @@
 
 ## 💼 Professional Experience
 
+<details open>
+<summary><strong>🇬🇧 English</strong></summary>
+
 ### Network Technician — PT ACS Wineto
 *5 months*
 
-- Installed and configured customer Wi-Fi connections, including modem setup and basic network connectivity checks.
-- Performed initial troubleshooting for connection and modem-related issues to support service readiness.
-- Coordinated with the technical team during field installations and service tasks.
-
-### Production Operator — PT Inti Nomika Indonesia
-*1 year*
-
-- Supported carton production activities, including packing, product handling, and preparation for dispatch.
-- Followed production instructions and quality checks to help maintain consistent output.
-- Prepared routine production records and reported work progress to the team.
-
-### Warehouse Picker — Sociolla Warehouse
-*2 months · Seasonal*
-
-- Picked cosmetic products based on order information and warehouse picking procedures.
-- Checked product items and quantities before moving orders to the next fulfillment stage.
-- Helped maintain an organized picking area and supported daily warehouse operations.
+- Installed and configured Wi-Fi connections at customer locations, including modem setup and connectivity checks.
+- Performed basic network troubleshooting to help resolve connection issues.
+- Coordinated with the technical team during on-site installation activities.
 
 ### Electrical Panel Assembly — PT Simetri
 *1 month*
 
-- Assisted with electrical panel assembly by preparing components and supporting basic installation tasks.
-- Followed team instructions and project requirements for panel work intended for hospital facilities.
-- Supported the assembly team in keeping components and work areas organized.
+- Assisted with electrical panel assembly and component preparation.
+- Supported panel assembly work for hospital-related projects.
+- Followed technical instructions and project requirements while working with the team.
+
+</details>
+
+<details>
+<summary><strong>🇮🇩 Bahasa Indonesia</strong></summary>
+
+### Teknisi Jaringan — PT ACS Wineto
+*5 bulan*
+
+- Melakukan instalasi dan konfigurasi koneksi Wi-Fi di lokasi pelanggan, termasuk pengaturan modem dan pemeriksaan koneksi.
+- Melakukan troubleshooting jaringan dasar untuk membantu menangani masalah koneksi.
+- Berkoordinasi dengan tim teknis selama kegiatan instalasi di lapangan.
+
+### Perakitan Panel Listrik — PT Simetri
+*1 bulan*
+
+- Membantu proses perakitan panel listrik dan persiapan komponen.
+- Mendukung pekerjaan perakitan panel untuk proyek yang berkaitan dengan kebutuhan rumah sakit.
+- Mengikuti instruksi teknis dan persyaratan proyek saat bekerja bersama tim.
+
+</details>
 
 ## 📊 GitHub Statistics
 
