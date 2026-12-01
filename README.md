@@ -58,11 +58,7 @@
 
 ## 📊 GitHub Statistics
 
-The profile rank card is generated and stored in this repository through GitHub Actions.
-
-<div align="center">
-  <img src="./profile/stats.svg" alt="GitHub statistics and profile rank" />
-</div>
+The profile rank card is being configured with a dedicated GitHub token. It will be displayed here after the first successful workflow run.
 
 ## 🤝 Connect
 
