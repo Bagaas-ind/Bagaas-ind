@@ -20,16 +20,12 @@
 - Interested in backend engineering, database design, API development, and deployment.
 - I value maintainable code, clear documentation, and solving real operational problems through software.
 
-## 📈 Most Used Languages & Technologies
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagaas-ind&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&card_width=600"
-    alt="Most used programming languages across public GitHub repositories"
-  />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Technologies and tools" />
 </div>
 
-This chart summarizes programming-language usage across my public GitHub repositories. It reflects repository code distribution, not framework expertise or overall skill level.
 
 ## 💼 Work experience | Internship
 
@@ -80,11 +76,15 @@ This chart summarizes programming-language usage across my public GitHub reposit
   />
   <br/>
   <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagaas-ind&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&card_width=600"
+    alt="Most used programming languages across public GitHub repositories"
+  />
+  <br/>
+  <img
     src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
     alt="Bagaas GitHub Contribution Streak"
   />
 </div>
----
 
 ## 🤝 Connect
 
