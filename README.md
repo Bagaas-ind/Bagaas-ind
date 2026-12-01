@@ -20,27 +20,16 @@
 - Interested in backend engineering, database design, API development, and deployment.
 - I value maintainable code, clear documentation, and solving real operational problems through software.
 
-## 🛠️ Tech Stack & Tools
+## 📈 Most Used Languages & Technologies
 
-### Core Technologies
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,nodejs,mysql,git,github,vscode&perline=8" alt="Core technologies and daily development tools" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagaas-ind&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&card_width=600"
+    alt="Most used programming languages across public GitHub repositories"
+  />
 </div>
 
-### Frameworks & Platforms
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,react,nextjs,express,django,flask,fastapi,spring,supabase,tailwind&perline=8" alt="Frameworks and platforms used across projects and development experiments" />
-</div>
-
-### Development & Networking
-- **Backend & API:** PHP Native, Laravel, Node.js, Express.js, REST API, Composer, npm.
-- **Python & Java:** Python with Django, Flask, and FastAPI; Java with Spring Boot.
-- **Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS, and Tailwind CSS.
-- **Database:** MySQL and Supabase (PostgreSQL).
-- **Workflow:** Git, GitHub, VS Code, Windows CMD, and PowerShell.
-- **Networking:** Wi-Fi, LAN/WLAN, modem/router configuration, IP addressing, DHCP, and Cisco Packet Tracer.
-
-*The list reflects technologies used across my projects, CLI development, coursework, and hands-on troubleshooting—not every framework is used at the same depth.*
+This chart summarizes programming-language usage across my public GitHub repositories. It reflects repository code distribution, not framework expertise or overall skill level.
 
 ## 💼 Work experience | Internship
 
