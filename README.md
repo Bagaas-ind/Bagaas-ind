@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Bagaas!+%F0%9F%91%8B;Information+Systems+Student;Fullstack+Web+Developer;Building+Useful+Tools+%26+Web+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Bagaas!+%F0%9F%91%8B;Information+Systems+Student;Fullstack+Web+Developer;Building+Useful+Tools+%26+Web+Apps" alt="Typing SVG" />
 </a>
 
 **Information Systems Student · Fullstack Web Developer**
@@ -13,11 +13,55 @@
 
 ---
 
+<details open>
+<summary><strong>🇮🇩 Bahasa Indonesia</strong></summary>
+
+## 👋 Tentang Saya
+
+- 🎓 Mahasiswa Sistem Informasi di **Universitas Insan Pembangunan Indonesia**.
+- 💻 Berfokus pada pengembangan aplikasi web fullstack, tools developer, dan otomasi.
+- 🧩 Senang mengubah permasalahan nyata menjadi perangkat lunak yang berguna dan mudah dipelihara.
+- 🌱 Saat ini terus mengembangkan kemampuan backend, perancangan sistem, dan deployment.
+
+## 🛠️ Teknologi & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,react,nextjs,vue,laravel,tailwind,mysql,supabase,git,github,vscode,figma&perline=9" alt="Teknologi dan tools yang digunakan" />
+</div>
+
+## 💼 Pengalaman
+
+**Network Technician — PT ACS Wineto** · 5 Bulan
+
+- Melakukan instalasi koneksi Wi-Fi di lokasi pelanggan.
+- Memeriksa kualitas modem dan menangani troubleshooting jaringan dasar.
+- Berkoordinasi dengan tim teknis selama proses instalasi.
+
+**Electrical Panel Assembly — PT Simetri** · 1 Bulan
+
+- Membantu perakitan panel listrik dan persiapan komponen.
+- Mendukung pekerjaan proyek panel listrik untuk kebutuhan rumah sakit.
+
+## 📊 Statistik GitHub
+
+Kartu statistik dibuat otomatis melalui GitHub Actions dan disimpan langsung di repository ini agar tidak bergantung pada layanan gambar publik yang sering terkena rate limit.
+
+<div align="center">
+  <img src="./profile/stats.svg" alt="Statistik GitHub dan peringkat profil Bagaas" />
+  <br/>
+  <img src="./profile/top-langs.svg" alt="Bahasa pemrograman yang paling sering digunakan" />
+</div>
+
+</details>
+
+<details>
+<summary><strong>🇬🇧 English</strong></summary>
+
 ## 👋 About Me
 
 - 🎓 Information Systems student at **Universitas Insan Pembangunan Indonesia**.
-- 💻 Interested in building fullstack web applications, developer tools, and practical automation.
-- 🧩 Focused on turning real-world problems into useful, maintainable software.
+- 💻 Focused on fullstack web applications, developer tools, and practical automation.
+- 🧩 I enjoy turning real-world problems into useful and maintainable software.
 - 🌱 Currently improving my skills in backend development, system design, and deployment.
 
 ## 🛠️ Tech Stack
@@ -37,22 +81,17 @@
 **Electrical Panel Assembly — PT Simetri** · 1 Month
 
 - Assisted with electrical panel assembly and component preparation.
-- Supported panel projects for hospital requirements.
+- Supported electrical panel projects for hospital requirements.
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+Stats cards are generated automatically with GitHub Actions and stored in this repository to avoid relying on public image services that may be rate-limited.
 
-<a href="https://github.com/Bagaas-ind">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Bagaas-ind&show_icons=true&include_all_commits=true&rank_icon=default&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=86400" alt="Bagaas's GitHub stats and profile rank" />
-</a>
-<a href="https://github.com/Bagaas-ind">
-  <img height="180" src="https://streak-stats.demolab.com?user=Bagaas-ind&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&cache=86400" alt="Bagaas's GitHub contribution streak" />
-</a>
+</details>
 
-</div>
+---
 
-## 🤝 Connect
+## 🤝 Terhubung / Connect
 
 <div align="center">
 
