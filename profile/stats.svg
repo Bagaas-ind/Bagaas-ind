@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img" aria-labelledby="title desc">
-  <title id="title">Bagaas GitHub profile snapshot</title>
-  <desc id="desc">A static snapshot of GitHub activity metrics previously displayed on this profile.</desc>
-  <rect x="1" y="1" width="718" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <text x="28" y="34" fill="#58a6ff" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">GitHub Profile Snapshot</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-labelledby="title desc">
+  <title id="title">Bagaas GitHub statistics</title>
+  <desc id="desc">Previously captured profile snapshot: 497 commits, 62 pull requests, 6 stars, and 2 issues.</desc>
+  <rect x="1" y="1" width="418" height="178" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="22" y="32" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">GitHub Statistics</text>
   <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-    <g transform="translate(90 0)"><text x="0" y="91" fill="#f0f6fc" font-size="30" font-weight="700">497</text><text x="0" y="119" fill="#8b949e" font-size="13">Commits</text></g>
-    <g transform="translate(225 0)"><text x="0" y="91" fill="#f0f6fc" font-size="30" font-weight="700">62</text><text x="0" y="119" fill="#8b949e" font-size="13">Pull Requests</text></g>
-    <g transform="translate(360 0)"><text x="0" y="91" fill="#f0f6fc" font-size="30" font-weight="700">6</text><text x="0" y="119" fill="#8b949e" font-size="13">Stars</text></g>
-    <g transform="translate(495 0)"><text x="0" y="91" fill="#f0f6fc" font-size="30" font-weight="700">2</text><text x="0" y="119" fill="#8b949e" font-size="13">Issues</text></g>
-    <g transform="translate(625 0)"><text x="0" y="91" fill="#3fb950" font-size="30" font-weight="700">B-</text><text x="0" y="119" fill="#8b949e" font-size="13">Rank</text></g>
+    <g transform="translate(62 0)"><text x="0" y="91" fill="#58a6ff" font-size="27" font-weight="700">497</text><text x="0" y="115" fill="#8b949e" font-size="11">Commits</text></g>
+    <g transform="translate(160 0)"><text x="0" y="91" fill="#58a6ff" font-size="27" font-weight="700">62</text><text x="0" y="115" fill="#8b949e" font-size="11">Pull Requests</text></g>
+    <g transform="translate(258 0)"><text x="0" y="91" fill="#58a6ff" font-size="27" font-weight="700">6</text><text x="0" y="115" fill="#8b949e" font-size="11">Stars</text></g>
+    <g transform="translate(356 0)"><text x="0" y="91" fill="#58a6ff" font-size="27" font-weight="700">2</text><text x="0" y="115" fill="#8b949e" font-size="11">Issues</text></g>
   </g>
-  <text x="28" y="151" fill="#6e7681" font-family="Segoe UI,Arial,sans-serif" font-size="10">Static snapshot · Replace with refreshed figures when verified</text>
+  <text x="22" y="155" fill="#6e7681" font-family="Segoe UI,Arial,sans-serif" font-size="10">Static snapshot · Last captured profile figures</text>
 </svg>
