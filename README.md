@@ -12,9 +12,11 @@
 
 ---
 
-### 👋 About
+### 👋 About Me
 
-I enjoy building practical web applications and developer tools. My interests include backend development, database design, and API integration.
+I'm an Information Systems student who builds web applications and developer tools while continuing to improve my skills in fullstack development. I usually work with PHP and JavaScript ecosystems, and I'm interested in backend logic, database design, and connecting applications through APIs.
+
+Outside of software development, I've also gained hands-on experience in network installation, warehouse operations, production, and electrical panel assembly. Those roles taught me to follow technical procedures, work carefully, and collaborate with a team.
 
 ### 🧰 Tech Stack
 
@@ -22,17 +24,35 @@ I enjoy building practical web applications and developer tools. My interests in
   <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,python,tailwind,bootstrap,mysql,postgres,supabase,nodejs,git,github,vscode&perline=8" alt="Tech stack: PHP, Laravel, JavaScript, TypeScript, React, Next.js, Python, Tailwind CSS, Bootstrap, MySQL, PostgreSQL, Supabase, Node.js, Git, GitHub, and VS Code" />
 </div>
 
-### 💼 Work Experience
+### 💼 Work & Internship Experience
 
-**Network Technician · PT ACS Wineto**  
+**Network Technician Intern (PKL) · PT ACS Wineto**  
 *5 months*
-- Installed and configured customer Wi-Fi connections and modems.
-- Performed basic network troubleshooting and on-site installation support.
+- Assisted with on-site Wi-Fi installation and configuration for customers.
+- Configured customer modems and performed modem quality checks (QC).
+- Helped troubleshoot basic network and connectivity issues.
+- Explained basic connection and device usage to customers when needed.
+- Coordinated with other technicians to support installation and service activities.
 
-**Electrical Panel Assembly · PT Simetri**  
-*1 month*
-- Assisted with electrical panel assembly and component preparation.
-- Supported panel assembly work for hospital-related projects.
+**Production Operator · PT Inti Nomika Indonesia**  
+*1 year*
+- Worked on carton production and handling activities.
+- Prepared, packed, and checked products according to production requirements.
+- Supported daily production targets while maintaining accuracy and work-area organization.
+- Helped prepare production records and routine reports.
+
+**Warehouse Picker · Sociolla Warehouse**  
+*2 months · Seasonal / year-end period*
+- Picked cosmetic and beauty products based on order lists.
+- Checked product names, variants, and quantities before packing.
+- Helped maintain order accuracy and support warehouse fulfillment activities.
+
+**Electrical Panel Assembly Assistant · PT Simetri**  
+*1 month · While attending vocational school*
+- Assisted with electrical panel assembly for project requirements.
+- Prepared components and supported the panel assembly process.
+- Worked with the team on electrical panel projects, including hospital-related project work.
+- Followed assembly instructions and basic workplace safety procedures.
 
 ### 📊 GitHub Overview
 
