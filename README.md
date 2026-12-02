@@ -30,12 +30,6 @@ I build web applications and small developer tools, mainly with PHP, JavaScript,
 - Checked modem functionality and helped resolve basic connectivity problems.
 - Assisted with on-site network installation and customer support.
 
-**Production Operator · PT Inti Nomika Indonesia**  
-*1 year*
-- Worked in carton production, including product handling and packing.
-- Checked packed products and supported daily production targets.
-- Assisted with production records and routine reporting.
-
 **Electrical Panel Assembly · PT Simetri**  
 *1 month · While attending vocational school*
 - Prepared components and assisted with electrical panel assembly.
