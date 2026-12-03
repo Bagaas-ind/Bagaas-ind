@@ -29,36 +29,16 @@ I am an Information Systems student and Fullstack Web Developer focused on build
 
 ### 🛠️ Tech Stack
 
-<table width="100%">
-  <tr>
-    <th align="left" width="25%">Category</th>
-    <th align="left" width="75%">Technologies</th>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bootstrap&perline=8" height="32" alt="Frontend" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python&perline=8" height="32" alt="Backend" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Database & BaaS</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=8" height="32" alt="Database" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Tools & DevOps</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=8" height="32" alt="Tools" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bootstrap&perline=10" alt="Frontend" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python&perline=10" alt="Backend" /> |
+| **Database & BaaS** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=10" alt="Database" /> |
+| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=10" alt="Tools" /> |
+
+</div>
 
 ---
 
