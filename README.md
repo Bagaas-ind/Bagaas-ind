@@ -9,10 +9,11 @@
 
   <p>
     <a href="mailto:bagasdwiakbaar@gmail.com">
-      <img src="https://img.shields.io/badge/Email-bagasdwiakbaar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-bagasdwiakbaar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
     </a>
+    &nbsp;
     <a href="https://www.instagram.com/_____bagaas.a/">
-      <img src="https://img.shields.io/badge/Instagram-%40____bagaas.a-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-%40____bagaas.a-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" />
     </a>
   </p>
 
@@ -28,12 +29,36 @@ I am an Information Systems student and Fullstack Web Developer focused on build
 
 ### 🛠️ Tech Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bootstrap&perline=6" height="28" alt="Frontend" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python&perline=6" height="28" alt="Backend" /> |
-| **Database & BaaS** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=6" height="28" alt="Database" /> |
-| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=6" height="28" alt="Tools" /> |
+<table width="100%">
+  <tr>
+    <th align="left" width="25%">Category</th>
+    <th align="left" width="75%">Technologies</th>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bootstrap&perline=8" height="32" alt="Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python&perline=8" height="32" alt="Backend" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Database & BaaS</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=8" height="32" alt="Database" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Tools & DevOps</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=8" height="32" alt="Tools" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -58,14 +83,12 @@ I am an Information Systems student and Fullstack Web Developer focused on build
 <div align="center">
   <table>
     <tr>
-      <td>
-        <img src="./profile/stats.svg" alt="GitHub Stats" />
+      <td align="center" valign="middle">
+        <img src="https://streak-stats.demolab.com/?user=Bagaas-ind&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" height="175" alt="GitHub Streak" />
       </td>
-      <td>
-        <img src="./profile/top-langs.svg" alt="Top Languages" />
+      <td align="center" valign="middle">
+        <img src="./profile/top-langs.svg" height="175" alt="Top Languages" />
       </td>
     </tr>
   </table>
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=Bagaas-ind&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="75%" alt="GitHub Streak" />
 </div>
