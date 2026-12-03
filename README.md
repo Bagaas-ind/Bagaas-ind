@@ -1,66 +1,71 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=520&height=38&lines=Hi%2C+I'm+Bagaas;Fullstack+Web+Developer;Information+Systems+Student" alt="Hi, I'm Bagaas" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=520&height=40&lines=Hi%2C+I'm+Bagaas;Fullstack+Web+Developer;Information+Systems+Student" alt="Typing SVG" />
 
-<p>
-  <strong>Fullstack Web Developer</strong><br/>
-  Information Systems · Universitas Insan Pembangunan Indonesia<br/>
-  Tangerang, Indonesia
-</p>
+  <p>
+    <strong>Fullstack Web Developer</strong> · Information Systems Student<br/>
+    Universitas Insan Pembangunan Indonesia · Tangerang, Indonesia
+  </p>
+
+  <p>
+    <a href="mailto:bagasdwiakbaar@gmail.com">
+      <img src="https://img.shields.io/badge/Email-bagasdwiakbaar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://www.instagram.com/_____bagaas.a/">
+      <img src="https://img.shields.io/badge/Instagram-%40____bagaas.a-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+  </p>
 
 </div>
 
 ---
 
-### About
+### 👨‍💻 About Me
 
-I build web applications and small developer tools, mainly with PHP, JavaScript, and their ecosystems. I’m currently studying Information Systems and improving my skills through hands-on projects, especially backend development, databases, and API integration.
+I am an Information Systems student and Fullstack Web Developer focused on building scalable web applications and practical developer tools. Working primarily within the **PHP** and **JavaScript/TypeScript** ecosystems, I specialize in backend architecture, relational database design, and seamless API integrations.
 
-### Technologies
+---
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,python,tailwind,bootstrap,mysql,postgres,supabase,nodejs,git,github,vscode&perline=8" alt="PHP, Laravel, JavaScript, TypeScript, React, Next.js, Python, Tailwind CSS, Bootstrap, MySQL, PostgreSQL, Supabase, Node.js, Git, GitHub, and VS Code" />
-</div>
+### 🛠️ Tech Stack
 
-### Work Experience
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,bootstrap&perline=6" height="28" alt="Frontend" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python&perline=6" height="28" alt="Backend" /> |
+| **Database & BaaS** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=6" height="28" alt="Database" /> |
+| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=6" height="28" alt="Tools" /> |
 
-**Network Technician · PT ACS Wineto**  
-*5 months*
-- Installed and configured customer Wi-Fi connections and modems.
-- Checked modem functionality and helped resolve basic connectivity problems.
-- Assisted with on-site network installation and customer support.
+---
 
-**Electrical Panel Assembly · PT Simetri**  
-*1 month · While attending vocational school*
-- Prepared components and assisted with electrical panel assembly.
-- Supported the team on electrical panel projects, including hospital-related work.
-- Followed assembly instructions and workplace safety procedures.
+### 💼 Experience
 
-### GitHub Stats
+**Network Technician** — *PT ACS Wineto*  
+`Duration: 5 Months`
+- Installed, configured, and deployed customer Wi-Fi networks and modem hardware on-site.
+- Diagnosed and resolved client-side connectivity issues to ensure stable network performance.
+- Delivered direct technical support and troubleshooting guidance to end-users.
+
+**Electrical Panel Assembly Technician** — *PT Simetri*  
+`Duration: 1 Month · Vocational Internship`
+- Assembled and wired electrical distribution panels in accordance with technical schematics.
+- Contributed to critical infrastructure projects, including electrical panel installations for hospital facilities.
+- Strictly adhered to industrial safety protocols and quality control standards.
+
+---
+
+### 📊 GitHub Analytics
 
 <div align="center">
   <table>
     <tr>
       <td>
-        <img src="./profile/stats.svg" alt="GitHub statistics" />
+        <img src="./profile/stats.svg" alt="GitHub Stats" />
       </td>
       <td>
-        <img src="./profile/top-langs.svg" alt="Most used programming languages" />
+        <img src="./profile/top-langs.svg" alt="Top Languages" />
       </td>
     </tr>
   </table>
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=Bagaas-ind&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="82%" alt="GitHub contribution streak" />
-</div>
-
-### Find Me
-
-<div align="center">
-  <a href="mailto:bagasdwiakbaar@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="30" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/_____bagaas.a/">
-    <img src="https://skillicons.dev/icons?i=instagram" width="30" alt="Instagram" />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=Bagaas-ind&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="75%" alt="GitHub Streak" />
 </div>
