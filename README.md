@@ -7,16 +7,6 @@
     Universitas Insan Pembangunan Indonesia · Tangerang, Indonesia
   </p>
 
-  <p>
-    <a href="mailto:bagasdwiakbaar@gmail.com">
-      <img src="https://img.shields.io/badge/Email-bagasdwiakbaar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
-    </a>
-    &nbsp;
-    <a href="https://www.instagram.com/_____bagaas.a/">
-      <img src="https://img.shields.io/badge/Instagram-%40____bagaas.a-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" />
-    </a>
-  </p>
-
 </div>
 
 ---
@@ -71,4 +61,20 @@ I am an Information Systems student and Fullstack Web Developer focused on build
       </td>
     </tr>
   </table>
+</div>
+
+---
+
+### 📬 Connect With Me
+
+<div align="center">
+
+  <a href="mailto:bagasdwiakbaar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bagasdwiakbaar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/_____bagaas.a/">
+    <img src="https://img.shields.io/badge/Instagram-%40____bagaas.a-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" />
+  </a>
+
 </div>
