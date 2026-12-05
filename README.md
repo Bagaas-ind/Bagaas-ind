@@ -32,7 +32,7 @@ I am an Information Systems student and Fullstack Web Developer focused on build
 
 ---
 
-### 💼 Experience
+### 💼 Experience | Internship
 
 **Network Technician** — *PT ACS Wineto*  
 `Duration: 5 Months`
